@@ -10,7 +10,8 @@ O objetivo é analisar os menores preços mensais e os descontos dos jogos, iden
 
 - Dataset: Steam price history (Nov 2023 - Oct 2025), de andrii222.
 - Fonte: https://www.kaggle.com/datasets/andrii222/steam-price-history-nov-2023-oct-2025
-- Arquivo/versão utilizada: `steam_price_history.csv`.
+- Data de acesso ao Kaggle: **22/10/2026**.
+- Arquivo/versão utilizada: `steam_price_history.csv` do ZIP (Version 1).
 - Base original: 13.119 registros, 14 variáveis, 660 nomes de jogos e 25 meses.
 - ZIP original: 275.386 bytes. CSV descompactado: 1.720.080 bytes (1,72 MB decimal).
 - Processamento: 13.119 registros explorados e preparados; 12.796 no período selecionado; 12.672 utilizados nas análises de preços e descontos (24 meses).
