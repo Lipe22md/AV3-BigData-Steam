@@ -2,7 +2,7 @@
 
 ## Análise da evolução dos preços dos jogos na Steam
 
-Integrantes: Vinícius, Davi, Lucas e Robert. **Completar os nomes antes da publicação.**
+Integrantes: Vinícius Ramos Rios dos Reis, Lucas Melo de Jesus, Robert Filipe Miranda Costa e Davi Santana dos Santos.
 
 O objetivo é analisar os menores preços mensais e os descontos dos jogos, identificando períodos de redução que possam ajudar nas decisões de compra e no planejamento de promoções.
 
